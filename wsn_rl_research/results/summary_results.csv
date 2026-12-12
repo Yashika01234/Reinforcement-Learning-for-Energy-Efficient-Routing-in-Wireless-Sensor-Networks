@@ -1,0 +1,7 @@
+,seed,seed,FND_rounds,FND_rounds,HND_rounds,HND_rounds,L50_rounds,L50_rounds,packets_generated,packets_generated,packets_delivered,packets_delivered,energy_per_delivered_packet_mJ,energy_per_delivered_packet_mJ,PDR,PDR
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,,,
+Dijkstra,0.0,,116.0,,600.0,,252.0,,11802.0,,11757.0,,1.0721580946355813,,0.9961870869344179,
+Double Q-Learning,0.0,,65.0,,600.0,,243.0,,10710.0,,10590.0,,1.5817852162451986,,0.988795518207283,
+Q-Learning,0.0,,95.0,,600.0,,234.0,,10435.0,,10242.0,,1.7173358024891585,,0.9815045519885003,
+SARSA,0.0,,97.0,,600.0,,227.0,,10401.0,,10279.0,,1.5877576129920592,,0.9882703586193635,
