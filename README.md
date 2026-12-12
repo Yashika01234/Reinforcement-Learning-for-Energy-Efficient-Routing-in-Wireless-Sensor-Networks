@@ -1,21 +1,13 @@
-&#x20;\<div align="center">
-
 # 🌿 Reinforcement Learning for Energy-Efficient Routing
 
 ### Intelligent Routing Optimization in Wireless Sensor Networks
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Reinforcement-Learning-purple?style=for-the-badge](https://img.shields.io/badge/Reinforcement-Learning-purple?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Wireless%20Sensor%20Networks-2ea44f?style=for-the-badge](https://img.shields.io/badge/Domain-Wireless%20Sensor%20Networks-2ea44f?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Research%20Project-orange?style=for-the-badge](https://img.shields.io/badge/Status-Research%20Project-orange?style=for-the-badge)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Reinforcement Learning](https://img.shields.io/badge/Reinforcement-Learning-8A2BE2?style=flat-square)
+![WSN](https://img.shields.io/badge/Domain-Wireless%20Sensor%20Networks-2E8B57?style=flat-square)
+![Research](https://img.shields.io/badge/Project-Research-orange?style=flat-square)
 
-**Exploring intelligent, energy-aware routing through classical algorithms and Reinforcement Learning.**
-
-\<br/>
-
-\</div>
+*Exploring intelligent, energy-aware routing through classical algorithms and Reinforcement Learning.*
 
 ---
 
@@ -39,14 +31,12 @@ This project presents a simulation-based comparative study of classical routing 
 
 ## 🧠 Algorithms Implemented
 
-Four routing strategies are implemented and evaluated.
-
-| Algorithm            | Approach                                  |
-| :------------------- | :---------------------------------------- |
-| 🔹 Dijkstra          | Minimum-energy path selection             |
-| 🔹 Q-Learning        | Off-policy Reinforcement Learning         |
+| Algorithm | Approach |
+|:---|:---|
+| 🔹 Dijkstra | Minimum-energy path selection |
+| 🔹 Q-Learning | Off-policy Reinforcement Learning |
 | 🔹 Double Q-Learning | Reduces overestimation using two Q-tables |
-| 🔹 SARSA             | On-policy Reinforcement Learning          |
+| 🔹 SARSA | On-policy Reinforcement Learning |
 
 ---
 
@@ -93,47 +83,45 @@ The simulation uses a distance-dependent radio energy model.
 
 **1. Transmission Energy**
 
-[
-E\_{TX}(k,d)=kE\_{elec}+kE\_{amp}d^2
-]
+$$
+E_{TX}(k,d)=kE_{elec}+kE_{amp}d^2
+$$
 
 **2. Reception Energy**
 
-[
-E\_{RX}(k)=kE\_{elec}
-]
+$$
+E_{RX}(k)=kE_{elec}
+$$
 
 **3. Total Link Energy**
 
-[
-E\_{link}=E\_{TX}+E\_{RX}
-]
+$$
+E_{link}=E_{TX}+E_{RX}
+$$
 
 Where:
 
-- (k) = Packet size in bits
-- (d) = Transmission distance
-- (E\_{elec}) = Electronics energy coefficient
-- (E\_{amp}) = Amplifier energy coefficient
-
-This model helps evaluate the energy cost associated with communication between sensor nodes.
+- \(k\) = Packet size in bits
+- \(d\) = Transmission distance
+- \(E_{elec}\) = Electronics energy coefficient
+- \(E_{amp}\) = Amplifier energy coefficient
 
 ---
 
 ## 📊 Simulation Parameters
 
-| Parameter              | Configuration   |
-| :--------------------- | :-------------- |
-| Number of sensor nodes | 50              |
-| Network dimensions     | 100 × 100 units |
-| Sink position          | (50, 50)        |
-| Communication range    | 30 units        |
-| Initial energy         | 0.5 J           |
-| Packet size            | 4000 bits       |
-| Learning rate (α)      | 0.2             |
-| Discount factor (γ)    | 0.95            |
-| Training episodes      | 600             |
-| Maximum routing hops   | 20              |
+| Parameter | Configuration |
+|:---|:---:|
+| Number of sensor nodes | 50 |
+| Network dimensions | 100 × 100 units |
+| Sink position | (50, 50) |
+| Communication range | 30 units |
+| Initial energy | 0.5 J |
+| Packet size | 4000 bits |
+| Learning rate (α) | 0.2 |
+| Discount factor (γ) | 0.95 |
+| Training episodes | 600 |
+| Maximum routing hops | 20 |
 
 ---
 
@@ -141,13 +129,13 @@ This model helps evaluate the energy cost associated with communication between 
 
 The implemented algorithms are evaluated using the following metrics:
 
-| Metric                      | Description                                                              |
-| :-------------------------- | :----------------------------------------------------------------------- |
-| First Node Dies (FND)       | Round when the first sensor node exhausts its energy                     |
-| Half Nodes Dead (HND)       | Round when at least 50% of nodes die                                     |
-| Network Lifetime (L50)      | Round when packet delivery performance falls below the defined threshold |
-| Packet Delivery Ratio (PDR) | Successfully delivered packets / generated packets                       |
-| Energy per Delivered Packet | Total energy consumed per successfully delivered packet                  |
+| Metric | Description |
+|:---|:---|
+| First Node Dies (FND) | Round when the first sensor node exhausts its energy |
+| Half Nodes Dead (HND) | Round when at least 50% of nodes die |
+| Network Lifetime (L50) | Round when packet delivery performance falls below the defined threshold |
+| Packet Delivery Ratio (PDR) | Successfully delivered packets / generated packets |
+| Energy per Delivered Packet | Total energy consumed per successfully delivered packet |
 
 ### 📁 Generated Results
 
@@ -162,21 +150,19 @@ The simulation produces:
 
 ## 🛠️ Tech Stack
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-GitHub-black?style=flat-square&logo=github](https://img.shields.io/badge/Git-GitHub-black?style=flat-square\&logo=github)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-| Technology             | Purpose                       |
-| :--------------------- | :---------------------------- |
-| Python                 | Simulation and implementation |
-| NumPy                  | Numerical computations        |
-| Pandas                 | Data processing and analysis  |
-| Matplotlib             | Performance visualization     |
-| Reinforcement Learning | Adaptive routing decisions    |
+| Technology | Purpose |
+|:---|:---|
+| Python | Simulation and implementation |
+| NumPy | Numerical computations |
+| Pandas | Data processing and analysis |
+| Matplotlib | Performance visualization |
+| Reinforcement Learning | Adaptive routing decisions |
 
 ---
 
@@ -262,7 +248,7 @@ This is a **simulation-based research project**, not a physical hardware deploym
 - Network topologies are generated programmatically.
 - Routing decisions are evaluated within the implemented simulation model.
 - Energy consumption is calculated using the specified radio energy equations.
-- Results are dependent on simulation assumptions, reward design and network configuration.
+- Results depend on simulation assumptions, reward design and network configuration.
 
 All numerical findings should be interpreted as simulation outputs rather than real-world hardware measurements.
 
@@ -280,22 +266,14 @@ All numerical findings should be interpreted as simulation outputs rather than r
 
 ## 👩‍💻 Author
 
-\<div align="center">
-
-### Yashika Nanda
+**Yashika Nanda**
 
 Electronics & Communication Engineering
 
-
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Yashika01234-181717?style=for-the-badge&logo=github)](https://github.com/Yashika01234)
 
 ---
 
-\<div align="center">
-
-**🌿 Learning • Optimizing • Building**
+### 🌿 Learning • Optimizing • Building
 
 *Exploring intelligent routing for energy-efficient wireless communication.*
-
-\</div>
